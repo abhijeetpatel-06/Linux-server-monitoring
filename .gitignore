@@ -1,7 +1,7 @@
 # OS files
 .DS_Store
 Thumbs.db
-
+# this is only for a local uses 
 # Editor files
 .vscode/
 .idea/
